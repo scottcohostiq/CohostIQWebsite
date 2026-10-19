@@ -54,6 +54,17 @@ document.addEventListener('DOMContentLoaded', function() {
             link.addEventListener('click', closeMobileMenu);
         });
 
+        // Clear the open state when switching to the desktop navigation.
+        window.matchMedia('(max-width: 800px)').addEventListener('change', function(e) {
+            if (!e.matches) closeMobileMenu();
+        });
+
+        document.addEventListener('click', function(e) {
+            if (!mobileNav.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+                closeMobileMenu();
+            }
+        });
+
         // Close on Escape key
         document.addEventListener('keydown', function(e) {
             if (e.key === 'Escape' && mobileNav.classList.contains('active')) {

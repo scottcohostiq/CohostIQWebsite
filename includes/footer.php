@@ -55,6 +55,6 @@
         </div>
     </div>
 
-    <script src="js/main.js"></script>
+    <script src="js/main.js?v=20261018"></script>
 </body>
 </html>

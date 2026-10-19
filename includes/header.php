@@ -80,7 +80,7 @@ $canonicalUrl = $siteUrl . ($pageCanonical ?: ('/' . basename($_SERVER['SCRIPT_N
     <!-- Fonts (self-hosted to avoid third-party CORS/SRI/CSP scan findings) -->
     <link rel="stylesheet" href="css/fonts/inter.css">
     <link rel="stylesheet" href="css/style.css?v=20261001">
-    <link rel="stylesheet" href="css/redesign.css?v=20261001">
+    <link rel="stylesheet" href="css/redesign.css?v=20261018">
 
     <!-- Organization Schema (all pages) -->
     <script type="application/ld+json">
@@ -148,9 +148,11 @@ echo ciq_icon_sprite();
             <a href="integrations.php">Integrations</a>
             <a href="<?php echo $currentPage === 'hoa' ? 'hoa.php#hoa-pricing' : 'signup.php#pricing'; ?>">Pricing</a>
             <a href="faq.php">FAQ</a>
+            <div class="mobile-nav-actions">
             <a href="https://cohostiq.app/login.php" class="btn btn-outline">Log In</a>
             <a href="https://cohostiq.app/signup/request_demo.php" class="btn btn-secondary">Request a Demo</a>
             <a href="https://cohostiq.app/signup/signup.php" class="btn btn-primary">Start Free Trial</a>
+            </div>
         </div>
     </header>
 
