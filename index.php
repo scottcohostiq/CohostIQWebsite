@@ -12,7 +12,7 @@ require_once __DIR__ . '/includes/header.php';
    <h1>Great stays.<br>Better-run<br><em>business.</em></h1>
    <p class="intro">The guests checked out. The work didn’t.</p>
    <p class="hero-body">Bring owner billing, cohost payouts, maintenance, and cleaning operations together. Keep the PMS you use. Get the business behind every stay in order.</p>
-   <div class="hero-buttons"><a href="https://cohostiq.app/signup/signup.php" class="btn btn-primary">Try CohostIQ free <span aria-hidden="true">↗</span></a><a href="https://cohostiq.app/signup/request_demo.php" class="text-link">Walk through a demo <span aria-hidden="true">→</span></a></div>
+   <div class="hero-buttons"><a href="https://cohostiq.app/signup/signup.php" class="btn btn-primary">Try CohostIQ free <span aria-hidden="true">↗</span></a><a href="https://cohostiq.app/signup/demo.php" class="text-link">Walk through a demo <span aria-hidden="true">→</span></a></div>
    <p class="quiet">First 2 calendar months free. No contracts.</p>
   </div>
   <div class="hero-art" aria-label="Illustrative owner billing workflow using sample data">
