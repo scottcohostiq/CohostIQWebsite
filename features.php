@@ -50,7 +50,7 @@ function ciq_badge_addon() {
                     <div class="feature-icon"><?php echo ciq_icon('wallet'); ?></div>
                     <h3 class="feature-title">Accounting &amp; Owner Billing</h3>
                     <p class="feature-description">
-                        Owner statements, per-property fee rules, cohost payout math, and two-way QuickBooks sync. The numbers foot to the penny, the same way, every month.
+                        Owner statements, per-property fee rules, cohost payout math, and two-way QuickBooks sync. The same rules, applied the same way, every month.
                     </p>
                 </div>
                 <div class="feature-card">
@@ -90,7 +90,7 @@ function ciq_badge_addon() {
                     <div class="feature-icon"><?php echo ciq_icon('bot'); ?></div>
                     <h3 class="feature-title">AI Guest Messaging <?php echo ciq_badge_beta(); ?></h3>
                     <p class="feature-description">
-                        CIQ Concierge drafts or auto-sends guest replies grounded in your real property data, and never invents details.
+                        CIQ Concierge drafts or auto-sends guest replies grounded in your real property data, and built to answer only from details it can verify.
                     </p>
                 </div>
                 <div class="feature-card">
@@ -256,7 +256,7 @@ function ciq_badge_addon() {
                 <div class="feature-detail-text">
                     <h3><?php echo ciq_icon('wallet'); ?> Accounting &amp; Owner Statements <?php echo ciq_badge_core(); ?></h3>
                     <p>
-                        Stop spending hours on spreadsheets. CohostIQ automatically generates professional owner statements, tracks expenses, and ensures you never miss a billable item again.
+                        Stop spending hours on spreadsheets. CohostIQ automatically generates professional owner statements, tracks expenses, and helps you catch billable items before statements go out.
                     </p>
                     <ul class="feature-detail-list">
                         <li>Automatic statement generation from reservation data</li>
@@ -810,7 +810,7 @@ function ciq_badge_addon() {
                 <div class="feature-detail-text">
                     <h3><?php echo ciq_icon('bot'); ?> AI Guest Messaging, CIQ Concierge <?php echo ciq_badge_addon(); ?><?php echo ciq_badge_beta(); ?></h3>
                     <p>
-                        An AI that answers guests like a member of your team, grounded in your real property data. It drafts replies for you to approve, or sends vetted answers on its own, and it never invents details it can't verify.
+                        An AI that answers guests like a member of your team, grounded in your real property data. It drafts replies for you to approve, or sends vetted answers on its own, and it is built to answer only from details it can verify.
                     </p>
                     <ul class="feature-detail-list">
                         <li>Replies grounded in each property's real facts, not guesswork</li>

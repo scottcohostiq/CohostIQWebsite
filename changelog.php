@@ -102,7 +102,7 @@ $entries = [
      'body' => 'See each property\'s thermostat alongside your smart locks and get flagged when something looks wrong with the thermostat or AC, like high humidity or a fan left on. Included when you connect Hospitable.'],
 
     ['date' => '2026-06-18', 'category' => 'ai', 'title' => 'CIQ Concierge: AI guest messaging that answers like your team',
-     'body' => 'Grounded in your real property data, it drafts or auto-sends guest replies, checks live availability, and handles early check-in requests, never inventing details.'],
+     'body' => 'Grounded in your real property data, it drafts or auto-sends guest replies, checks live availability, and handles early check-in requests, and is built to answer only from details it can verify.'],
 
     ['date' => '2026-06-18', 'category' => 'integrations', 'title' => 'Smart lock control comes to CohostIQ',
      'body' => 'Manage your properties\' smart locks from CohostIQ, with battery alerts and per-lock problem tracking, included when you connect Hospitable.'],
