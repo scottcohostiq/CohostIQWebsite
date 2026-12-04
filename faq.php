@@ -381,7 +381,7 @@ require_once __DIR__ . '/includes/header.php';
                     </div>
                     <div class="faq-answer">
                         <div class="faq-answer-content">
-                            Yes, but on rails. Owner billing, cohost payouts, and statement math run on deterministic rules so the dollars are always right. AI shows up where it actually helps:
+                            Yes, but on rails. Owner billing, cohost payouts, and statement math run on the billing rules you set, not on AI guesses, so you can trace and check the numbers. AI shows up where it actually helps:
                             <ul style="margin-top: 12px; padding-left: 20px;">
                                 <li><strong>CIQ Concierge (Beta).</strong> AI guest messaging that drafts or auto-sends replies grounded in each property's real data, and never invents details it can't verify. A human can step in anytime. Available as an add-on module.</li>
                                 <li><strong>InboxIQ (Beta).</strong> Every guest conversation in one installable app for your team, with CIQ Concierge suggestions built in. Available as an add-on module.</li>
