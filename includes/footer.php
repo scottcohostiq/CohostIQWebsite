@@ -6,8 +6,7 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <a href="index.php" class="logo" aria-label="CohostIQ - Home">
-                        <div class="logo-icon" aria-hidden="true">C</div>
-                        CohostIQ
+                        <span style="display:block;position:relative;overflow:hidden;width:min(184px, 54vw);max-width:100%;aspect-ratio:5"><img src="/images/cohostiq-wordmark.png" alt="CohostIQ" style="position:absolute;left:-11.11%;top:-50%;width:120%;max-width:none;max-height:none;height:auto;display:block"></span>
                     </a>
                     <p class="footer-description">
                         Operational tools for vacation rental co-hosts and property managers. Billing, maintenance tracking, team management, and reporting that your PMS doesn't provide.

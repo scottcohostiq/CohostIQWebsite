@@ -118,8 +118,7 @@ echo ciq_icon_sprite();
         <div class="container">
             <nav class="nav" role="navigation" aria-label="Main navigation">
                 <a href="index.php" class="logo" aria-label="CohostIQ - Home">
-                    <div class="logo-icon" aria-hidden="true">C</div>
-                    CohostIQ
+                    <span style="display:block;position:relative;overflow:hidden;width:min(184px, 54vw);max-width:100%;aspect-ratio:5"><img src="/images/cohostiq-wordmark.png" alt="CohostIQ" style="position:absolute;left:-11.11%;top:-50%;width:120%;max-width:none;max-height:none;height:auto;display:block"></span>
                 </a>
                 <div class="nav-links">
 
