@@ -1,0 +1,41 @@
+.ink {background:#0b2138;color:#e0ebf7}
+.spread {display:grid;grid-template-columns:1.1fr 1fr;gap:7%;align-items:center;padding-block:clamp(42px,6vw,96px)}
+.spread>* {min-width:0}
+.kicker {font-size:13px;letter-spacing:.105em;text-transform:uppercase;font-weight:650}
+.ink .kicker {color:#99caff}
+.ink h1 {font:600 clamp(43px,5.3vw,82px)/1.04 Inter,sans-serif;color:white;letter-spacing:-.055em;text-wrap:balance;overflow-wrap:anywhere}
+.ink em {color:#91c7ff;font:italic 1.08em Georgia,serif}
+.ink p:not(.kicker),.workday p {font-size:17px;line-height:1.62;margin:22px 0;max-width:66ch}
+.ink .btn {background:#fff;color:#102842;padding:15px 24px;font-size:16px}
+.ink .tour {display:inline-block;padding:14px;color:white;text-decoration:underline;text-underline-offset:5px}
+.ink p.fine {font-size:14px;margin-bottom:0}
+.ledger {background:#fffdf7;color:#344859;padding:clamp(20px,3vw,50px);border-top:7px solid #3389ff}
+.ledger .kicker,.ledger a,.workday a,.workday .kicker {color:#064fae}
+.ledger h2 {font-size:clamp(28px,3vw,42px);line-height:1.13}
+.ledger dl {display:grid;grid-template-columns:1fr auto;align-items:stretch;font-variant-numeric:tabular-nums;margin-bottom:15px}
+.ledger dt,.ledger dd {border-top:1px solid #bbc5cc;padding:15px 0;align-content:center}
+.ledger dd {font-size:24px;text-align:right;font-weight:600}
+.ledger small {display:block;font-size:14px}
+.ledger dd:last-child,.ledger dt:last-of-type {color:#054fae;font-weight:700}
+.ledger dd:last-child {font-size:38px}
+.workday {padding-block:64px}
+.workday h2 {font-size:clamp(34px,4vw,58px);font-weight:550;line-height:1.12}
+.workday h3 {margin-top:32px}
+.workday ol {display:grid;grid-template-columns:repeat(3,1fr);gap:30px;padding-left:22px;list-style:decimal}
+.workday li {border-top:1px solid #bcc8ce;padding-top:16px;font-size:19px;font-weight:600}
+.workday li p {font-weight:400}
+.workday a,.ledger a,.nav-links [aria-current],.mobile-nav [aria-current] {text-decoration:underline;text-underline-offset:4px}
+.new-pricing p,.new-faq details p,.founder-section p:not(.eyebrow),.footer-links a,.footer-description,.cookie-consent-content p,.new-pricing .pricing-fine,.price-row,.estimate label,.estimate p span,.faq-list summary {font-size:15px}
+.estimate input {font-size:16px;min-height:44px}
+@media(max-width:1000px){
+.nav-links,.nav-actions {display:none}
+.header .mobile-menu-btn {display:flex;width:44px;min-height:44px}
+.mobile-nav.active {display:block;top:100%;max-height:calc(100dvh - 100px);overflow:auto;background:#faf9f5;position:absolute}
+.spread,.workday ol {grid-template-columns:minmax(0,1fr);gap:30px}
+}
+@media(max-width:500px){
+.container {padding-inline:18px}
+.ink .tour {padding-left:0}
+.new-price-card {padding:18px}
+.new-section h2,.new-pricing h2,.closing h2,.page-header-title {font-size:32px;overflow-wrap:anywhere}
+}

@@ -139,12 +139,12 @@ require_once __DIR__ . '/includes/header.php';
 
                 <div class="faq-item" data-category="getting-started">
                     <div class="faq-question">
-                        <h4>What business types does CohostIQ support?</h4>
+<h4>Who is this for?</h4>
                         <div class="faq-toggle">+</div>
                     </div>
                     <div class="faq-answer">
                         <div class="faq-answer-content">
-                            CohostIQ supports short-term rentals (STR), mid-term rentals (MTR), small hotels, and homeowner associations (HOA). The onboarding wizard adapts to the type you pick: HOA companies skip PMS connection and reservation import, for example, and get dues rulesets instead of payment rulesets. Most of the platform (billing, reporting, owner/member portal, QuickBooks sync) works for all four. HOA management has its own set of tools; see <a href="hoa.php">HOA &amp; COA</a> for details.
+Short-term rental cohosts and property managers who handle owner billing, payouts and property operations. Signup currently requires US properties and bank accounts.
                         </div>
                     </div>
                 </div>
@@ -173,7 +173,7 @@ require_once __DIR__ . '/includes/header.php';
                             <ol style="margin-top: 12px; padding-left: 20px;">
                                 <li><strong>Connect.</strong> Connect your booking system (Hospitable), tell us whether you use QuickBooks, optionally set up Stripe for taking payments, and secure your account with two-factor sign-in.</li>
                                 <li><strong>Import.</strong> CohostIQ scans your booking system and shows you what it found. Pick the properties you want, confirm the cities and timezone (pulled from your properties, so you don't build a location list by hand), and optionally pull in your booking history. No booking system? Add your first property by hand with just a name and city.</li>
-                                <li><strong>Go.</strong> Set your cut (for example, a percentage of the nightly rate), add your owners, and optionally invite your team. HOA companies set up dues here instead.</li>
+                                <li><strong>Go.</strong> Set your cut (for example, a percentage of the nightly rate), add your owners, and optionally invite your team.</li>
                             </ol>
                             <p style="margin-top: 12px;">Every answer can be changed later.</p>
                         </div>
@@ -386,7 +386,7 @@ require_once __DIR__ . '/includes/header.php';
                                 <li><strong>CIQ Concierge (Beta).</strong> AI guest messaging that drafts or auto-sends replies grounded in each property's real data, and is built to answer only from details it can verify. A human can step in anytime. Available as an add-on module.</li>
                                 <li><strong>InboxIQ (Beta).</strong> Every guest conversation in one installable app for your team, with CIQ Concierge suggestions built in. Available as an add-on module.</li>
                                 <li><strong>Ask CohostIQ.</strong> A built-in assistant grounded in your real data. Ask "what was Sunset Villa's revenue last March?" or "any open maintenance at Lakeside?" and get answers from your portfolio. It can also create maintenance tickets straight from the conversation.</li>
-                                <li><strong>CohostIQ MCP (in development).</strong> Our own Model Context Protocol server, so you can connect Claude, ChatGPT, or Cursor to your CohostIQ data for fuzzy queries while the deterministic billing rules keep your statements safe.</li>
+<li><strong>Connected assistants.</strong> With Ask CohostIQ enabled for your company and account, connect Claude, ChatGPT or Grok. Your permissions still apply. You confirm changes before they happen.</li>
                             </ul>
                         </div>
                     </div>
@@ -415,8 +415,8 @@ require_once __DIR__ . '/includes/header.php';
                     <div class="faq-answer">
                         <div class="faq-answer-content">
                             For vacation rental and short-term rental portfolios, CohostIQ uses volume-based per-property pricing. The more properties you have, the lower the per-property rate, and volume discounts apply automatically as you add properties, so there's nothing to upgrade or downgrade manually. See the <a href="signup.php#pricing">pricing page</a> for current tiers.
-                            <br><br>
-                            Homeowner and condo associations are priced differently, by unit count, as a flat monthly rate. See <a href="hoa.php#hoa-pricing">HOA &amp; COA pricing</a>.
+
+
                         </div>
                     </div>
                 </div>

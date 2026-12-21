@@ -1,4 +1,4 @@
-    </main>
+</main>
 
     <!-- Footer -->
     <footer class="footer" role="contentinfo">
@@ -6,20 +6,20 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <a href="index.php" class="logo" aria-label="CohostIQ - Home">
-                        <div class="logo-icon" aria-hidden="true">C</div>
-                        CohostIQ
+                        <span style="display:block;position:relative;overflow:hidden;width:min(184px, 54vw);max-width:100%;aspect-ratio:5"><img src="/images/cohostiq-wordmark.png" alt="CohostIQ" style="position:absolute;left:-11.11%;top:-50%;width:120%;max-width:none;max-height:none;height:auto;display:block"></span>
                     </a>
                     <p class="footer-description">
-                        Operational tools for vacation rental co-hosts and property managers. Billing, maintenance tracking, team management, and reporting that your PMS doesn't provide.
+                        Owner billing and property operations for short-term rental cohosts.
                     </p>
                 </div>
                 <div class="footer-column">
                     <h4>Product</h4>
                     <nav class="footer-links" aria-label="Product links">
-                        <a href="features.php">Features</a>
-                        <a href="hoa.php">HOA &amp; COA</a>
+                        <a href="accounting.php"<?= $currentPage === 'accounting' ? ' aria-current="page"' : '' ?>>Accounting</a>
+                    <a href="owners.php"<?= $currentPage === 'owners' ? ' aria-current="page"' : '' ?>>Owner portal</a>
+                    <a href="features.php">Features</a>
                         <a href="integrations.php">Integrations</a>
-                        <a href="<?php echo ($currentPage ?? '') === 'hoa' ? 'hoa.php#hoa-pricing' : 'signup.php#pricing'; ?>">Pricing</a>
+                        <a href="signup.php#pricing">Pricing</a>
                         <a href="faq.php">FAQ</a>
                     </nav>
                 </div>
@@ -55,6 +55,6 @@
         </div>
     </div>
 
-    <script src="js/main.js"></script>
+    <script src="js/main.js?v=cohost2"></script>
 </body>
 </html>

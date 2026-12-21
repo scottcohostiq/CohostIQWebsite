@@ -137,7 +137,7 @@ require_once __DIR__ . '/includes/header.php';
                         <div class="integration-card-logo-wrap">
                             <img src="https://cohostiq.app/img/integrations/vrbo.png" alt="VRBO logo" height="48">
                         </div>
-                        <p>Import reservations via iCal feeds. Track VRBO bookings alongside Airbnb for unified owner statements and reporting across all channels.</p>
+<p>Import Vrbo reservations via iCal. If Hospitable processes your Vrbo payments, track the payout and account for fees when preparing owner statements.</p>
                         <div class="integration-capabilities">
                             <span class="capability-tag">iCal Sync</span>
                             <span class="capability-tag">Cross-Channel Reporting</span>
@@ -145,24 +145,13 @@ require_once __DIR__ . '/includes/header.php';
                         </div>
                         <a href="https://www.vrbo.com" target="_blank" rel="noopener noreferrer" class="integration-card-link">Visit VRBO &rarr;</a>
                     </div>
-                    <div class="integration-card">
-                        <div class="integration-card-status"><span class="status-dot status-live"></span> Full Support</div>
-                        <div class="integration-card-logo-wrap" style="min-height: 48px; display: flex; align-items: center;">
-                            <div style="background: linear-gradient(135deg, #f59e0b, #d97706); color: white; font-weight: 800; font-size: 1.1rem; padding: 10px 24px; border-radius: 8px;">Direct Bookings</div>
-                        </div>
-                        <p>Direct bookings sync through Hospitable alongside your Airbnb and VRBO reservations. All bookings flow into the same billing and reporting engine.</p>
-                        <div class="integration-capabilities">
-                            <span class="capability-tag">Via Hospitable</span>
-                            <span class="capability-tag">Unified Billing</span>
-                            <span class="capability-tag">All Channels Combined</span>
-                        </div>
-                    </div>
+<div class="integration-card"><h3>Slack</h3><p>Choose a channel for CIQ Concierge alerts when a guest message needs a person to step in.</p></div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Accounting & Payments -->
+<section class="container workday"><h2>Ask about a property</h2><p>Connect Claude, ChatGPT or Grok when Ask CohostIQ is enabled for your company and account. Ask which repairs are open or check a payout. Your account permissions apply, and you approve changes.</p></section>
     <section class="section">
         <div class="container">
             <div class="integration-category">

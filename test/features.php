@@ -25,14 +25,18 @@ function ciq_badge_addon() {
                 <span>/</span>
                 <span>Features</span>
             </nav>
-            <h1 class="page-header-title">The tools behind every property.</h1>
+            <h1 class="page-header-title">Tools for short-term rental cohosts.</h1>
             <p class="page-header-description">
                 Every CohostIQ account runs on the same core: accounting, PMS sync, maintenance, and reporting. From there, switch on the modules you need, cleaning operations, AI guest messaging, a unified inbox, upsells, and a branded guest portal.
             </p>
         </div>
     </section>
 
-    <!-- Core + Modules Overview -->
+<section class="container workday" id="operations"><p class="kicker">Property operations</p><h2>From the first owner meeting to the next checkout</h2>
+<h3>Bring on an owner</h3><p>Build a checklist once. Assign steps for the owner and repeat the property tasks for each home. Set due dates and specify which jobs have to happen first.</p>
+<h3>Adjust the calendar</h3><p>Admins and managers can select nights and edit rates or minimum stays. Check the updated dates on your connected booking channels.</p>
+<h3>Follow up on repairs</h3><p>Set a target for open tickets. The aging report shows overdue work, and a daily email summarizes ticket activity.</p>
+<a href="accounting.php">Explore owner billing →</a> &nbsp; <a href="owners.php">See the owner portal →</a></section>
     <section class="section">
         <div class="container">
             <div class="section-header">
@@ -1068,53 +1072,6 @@ function ciq_badge_addon() {
         </div>
     </section>
 
-    <!-- Add-on: HOA callout -->
-    <section class="feature-detail">
-        <div class="container">
-            <div class="feature-detail-content">
-                <div class="feature-detail-text">
-                    <h3><?php echo ciq_icon('building'); ?> HOA Management <?php echo ciq_badge_addon(); ?></h3>
-                    <p>
-                        Running a homeowners or condo association instead of (or alongside) short-term rentals? CohostIQ has a dedicated association business type with dues billing, elections, violations, a branded member portal, and a daily action center.
-                    </p>
-                    <ul class="feature-detail-list">
-                        <li>Dues and assessment billing with rulesets per unit type, late fees, and online payment by card or bank transfer</li>
-                        <li>Board elections with a nomination window, candidate review, and a certified ballot before voting opens</li>
-                        <li>Violations with fines, notice tracking, and a member response or appeal workflow</li>
-                        <li>Architectural review requests capturing the change, materials, contractor license, and CC&amp;R acknowledgment</li>
-                        <li>Buildings and common areas with roof, life-safety, insurance and reserve detail, and inspection due dates</li>
-                        <li>Branded member portal with your own logo, colors, and web address</li>
-                        <li>Board role appointments (president, treasurer, secretary, ARC chair) with full history</li>
-                        <li>Member request queue with detail view, reply, and status workflow</li>
-                        <li>Document library with folders and the uploader on record</li>
-                        <li>Daily action center: today's calendar, recent activity, and what needs attention</li>
-                        <li>Property and member CSV import in a single pass</li>
-                    </ul>
-                    <p style="margin-top: 16px;">
-                        <a href="hoa.php" style="color:#233e50; font-weight:600;">See the HOA module &rarr;</a>
-                    </p>
-                </div>
-                <div class="feature-detail-image">
-                    <div style="background: linear-gradient(135deg, #6d28d9, #8b5cf6); border-radius: 12px; padding: 24px; color: white;">
-                        <div style="font-weight: 700; font-size: 1.1rem; margin-bottom: 16px;">HOA Action Center</div>
-                        <div style="background: rgba(255,255,255,0.12); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px;">
-                            <div style="font-size: 13px; font-weight: 600;">3 member requests waiting</div>
-                            <div style="font-size: 12px; opacity: 0.85; margin-top: 2px;">Architectural review &middot; 2 dues questions</div>
-                        </div>
-                        <div style="background: rgba(255,255,255,0.12); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px;">
-                            <div style="font-size: 13px; font-weight: 600;">Board meeting Thursday</div>
-                            <div style="font-size: 12px; opacity: 0.85; margin-top: 2px;">Treasurer report due</div>
-                        </div>
-                        <div style="background: rgba(255,255,255,0.12); border-radius: 10px; padding: 12px 14px;">
-                            <div style="font-size: 13px; font-weight: 600;">42 members &middot; 38 properties</div>
-                            <div style="font-size: 12px; opacity: 0.85; margin-top: 2px;">Imported from one spreadsheet</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- More Features Grid -->
     <section class="section section-gray">
         <div class="container">
@@ -1151,7 +1108,7 @@ function ciq_badge_addon() {
                     <div class="feature-icon"><?php echo ciq_icon('credit-card'); ?></div>
                     <h3 class="feature-title">Stripe Payments</h3>
                     <p class="feature-description">
-                        Collect direct-booking deposits, charge guests for damages or extra fees, and pay owners out through Stripe.
+                        Charge guests for damages or extra fees, and pay owners out through Stripe.
                     </p>
                 </div>
                 <div class="feature-card">

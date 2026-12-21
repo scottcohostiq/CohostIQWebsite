@@ -1,134 +1,19 @@
 <?php
-$pageTitle = 'Sign Up - CohostIQ';
+$pageTitle = 'Pricing | CohostIQ';
 $pageDescription = 'Sign up for CohostIQ. Vacation rental operations management with billing, maintenance tracking, team management, and reporting. First 2 months free.';
 $currentPage = 'signup';
 $pageCanonical = '/signup.php';
 require_once __DIR__ . '/includes/header.php';
 ?>
-
-    <!-- Page Header -->
-    <section class="page-header">
-        <div class="container">
-            <nav class="breadcrumb">
-                <a href="index.php">Home</a>
-                <span>/</span>
-                <span>Sign Up</span>
-            </nav>
-            <h1 class="page-header-title">Get Started with CohostIQ</h1>
-            <p class="page-header-description">
-                Start with 2 months free. No contracts, cancel anytime.
-            </p>
-        </div>
-    </section>
-
-    <!-- Sign Up Section -->
-    <section class="signup-section">
-        <div class="container">
-            <div class="signup-grid">
-                <div class="signup-info">
-                    <h2>Why Choose CohostIQ?</h2>
-                    <p>We built CohostIQ because we couldn't find tools that handled the operational side of property management. Your PMS handles guests - we handle everything else.</p>
-
-                    <div class="signup-benefits">
-                        <div class="signup-benefit">
-                            <div class="signup-benefit-icon">&#9989;</div>
-                            <div class="signup-benefit-text">
-                                <h4>2 Months Free</h4>
-                                <p>Your first 2 calendar months are on us. All core features included. Limited time offer.</p>
-                            </div>
-                        </div>
-                        <div class="signup-benefit">
-                            <div class="signup-benefit-icon"><?php echo ciq_icon('rocket'); ?></div>
-                            <div class="signup-benefit-text">
-                                <h4>Quick Setup</h4>
-                                <p>Setup takes less than 5 minutes.</p>
-                            </div>
-                        </div>
-                        <div class="signup-benefit">
-                            <div class="signup-benefit-icon"><?php echo ciq_icon('link'); ?></div>
-                            <div class="signup-benefit-text">
-                                <h4>PMS Integration</h4>
-                                <p>Connect to Hospitable and other PMS platforms to enhance your operations.</p>
-                            </div>
-                        </div>
-                        <div class="signup-benefit">
-                            <div class="signup-benefit-icon"><?php echo ciq_icon('trending-up'); ?></div>
-                            <div class="signup-benefit-text">
-                                <h4>Scale Instantly</h4>
-                                <p>Adding a property used to take 1-2 hours of setup. Now it's instant - grow without growing your workload.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div style="background: #f3f3ed; border-radius: 12px; padding: 24px; margin-top: 30px;">
-                        <h4 style="margin-bottom: 16px; color: #203b4d;">What's Included:</h4>
-                        <ul style="display: flex; flex-direction: column; gap: 12px;">
-                            <li style="display: flex; align-items: center; gap: 10px;">
-                                <span style="color: #47745b;"><?php echo ciq_icon('check'); ?></span>
-                                <span>PMS integration & reservation sync</span>
-                            </li>
-                            <li style="display: flex; align-items: center; gap: 10px;">
-                                <span style="color: #47745b;"><?php echo ciq_icon('check'); ?></span>
-                                <span>Maintenance ticketing with item tracking</span>
-                            </li>
-                            <li style="display: flex; align-items: center; gap: 10px;">
-                                <span style="color: #47745b;"><?php echo ciq_icon('check'); ?></span>
-                                <span>Owner statements & billing</span>
-                            </li>
-                            <li style="display: flex; align-items: center; gap: 10px;">
-                                <span style="color: #47745b;"><?php echo ciq_icon('check'); ?></span>
-                                <span>All Airbnb payout methods supported</span>
-                            </li>
-                            <li style="display: flex; align-items: center; gap: 10px;">
-                                <span style="color: #47745b;"><?php echo ciq_icon('check'); ?></span>
-                                <span>QuickBooks integration</span>
-                            </li>
-                            <li style="display: flex; align-items: center; gap: 10px;">
-                                <span style="color: #47745b;"><?php echo ciq_icon('check'); ?></span>
-                                <span>Team management & task assignment</span>
-                            </li>
-                            <li style="display: flex; align-items: center; gap: 10px;">
-                                <span style="color: #47745b;"><?php echo ciq_icon('check'); ?></span>
-                                <span>Reporting & analytics</span>
-                            </li>
-                            <li style="display: flex; align-items: center; gap: 10px;">
-                                <span style="color: #47745b;"><?php echo ciq_icon('check'); ?></span>
-                                <span>Owner portal access</span>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="signup-form-container" id="signup">
-                    <div class="signup-form-header">
-                        <div style="background: linear-gradient(135deg, #233e50, #436072); color: white; display: inline-block; padding: 6px 16px; border-radius: 20px; font-weight: 600; font-size: 12px; margin-bottom: 12px;">2 Months Free</div>
-                        <h3>Start Your Free Trial</h3>
-                        <p>Your first 2 months are completely free. Setup takes less than 5 minutes.</p>
-                    </div>
-                    <div style="padding: 20px 0; text-align: center;">
-                        <a href="https://cohostiq.app/signup/signup.php" class="btn btn-primary btn-lg" style="width: 100%; display: block;">
-                            Start Free Trial
-                        </a>
-                        <p class="form-note" style="margin-top: 16px; text-align: center;">
-                            First 2 months free (limited time offer). No contracts, cancel anytime.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- Pricing Section -->
     <section class="section section-gray" id="pricing">
         <div class="container">
             <div class="section-header">
                 <span class="section-label">Pricing</span>
-                <h2 class="section-title">Simple Per-Property Pricing</h2>
+                <h1 class="section-title">Pricing for short-term rental cohosts</h1>
                 <p class="section-description">
                     For vacation rental and short-term rental portfolios. Start with 2 months free, then pay
                     per property with volume discounts as you grow.
-                    <br>
-                    Running a homeowner or condo association? <a href="hoa.php#hoa-pricing">Association pricing works differently.</a>
                 </p>
             </div>
 
@@ -183,7 +68,7 @@ require_once __DIR__ . '/includes/header.php';
 
                 <div class="pricing-calc-result">
                     <div class="pricing-calc-result-main">
-                        <div class="pricing-calc-result-value" id="calcTotal">$250</div>
+                        <div class="pricing-calc-result-value" id="calcTotal" aria-live="polite">$250</div>
                         <div class="pricing-calc-result-label">per month</div>
                     </div>
                     <div class="pricing-calc-result-meta">
@@ -192,7 +77,7 @@ require_once __DIR__ . '/includes/header.php';
                             <strong id="calcEffective">$10.00 / property</strong>
                         </div>
                         <div class="pricing-calc-result-row">
-                            <span>Annual</span>
+                            <span>12 full paid months</span>
                             <strong id="calcAnnual">$3,000 / year</strong>
                         </div>
                     </div>
@@ -203,11 +88,7 @@ require_once __DIR__ . '/includes/header.php';
                     <div class="pricing-calc-breakdown-rows" id="calcBreakdownRows"></div>
                 </div>
 
-                <p class="pricing-calc-foot">First 2 months are free. After that, you pay only for what you use.</p>
-                <p class="pricing-calc-foot" style="margin-top: 8px;">
-                    This calculator is for rental properties. Associations are priced by unit count,
-                    <a href="hoa.php#hoa-pricing">see HOA &amp; COA pricing</a>.
-                </p>
+                <p class="pricing-calc-foot">The first 2 calendar months are free. Estimates cover core features only. Cleaning operations and owner access are priced separately.</p>
             </div>
             <script>
             (function() {
@@ -296,7 +177,7 @@ require_once __DIR__ . '/includes/header.php';
 
             <!-- What's Included -->
             <div class="pricing-included">
-                <h3>Everything Included on Every Plan</h3>
+                <h3>Included in the core price</h3>
                 <div class="pricing-included-grid">
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>All Airbnb payout methods</span></div>
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>Owner statements & billing</span></div>
@@ -304,7 +185,6 @@ require_once __DIR__ . '/includes/header.php';
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>Property item tracking</span></div>
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>Team management</span></div>
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>Reporting & analytics</span></div>
-                    <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>Owner portal</span></div>
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>PMS integrations</span></div>
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>QuickBooks integration</span></div>
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>Unlimited team members</span></div>
@@ -317,7 +197,7 @@ require_once __DIR__ . '/includes/header.php';
         </div>
     </section>
 
-    <!-- FAQ Preview -->
+    <div class="container"><a href="https://cohostiq.app/signup/signup.php" class="btn btn-primary">Start free trial</a></div>
     <section class="section">
         <div class="container">
             <div class="section-header">

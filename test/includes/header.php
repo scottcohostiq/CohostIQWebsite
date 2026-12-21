@@ -79,8 +79,8 @@ $canonicalUrl = $siteUrl . ($pageCanonical ?: ('/' . basename($_SERVER['SCRIPT_N
 
     <!-- Fonts (self-hosted to avoid third-party CORS/SRI/CSP scan findings) -->
     <link rel="stylesheet" href="css/fonts/inter.css">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/redesign.css">
+    <link rel="stylesheet" href="css/style.css?v=20261001">
+    <link rel="stylesheet" href="css/redesign.css?v=cohost2">
 
     <!-- Organization Schema (all pages) -->
     <script type="application/ld+json">
@@ -103,6 +103,7 @@ $canonicalUrl = $siteUrl . ($pageCanonical ?: ('/' . basename($_SERVER['SCRIPT_N
     <?php echo $pageSchema; ?>
     </script>
 <?php endif; ?>
+<link rel="stylesheet" href="css/focus.css?v=2">
 </head>
 <body>
 <?php
@@ -118,15 +119,16 @@ echo ciq_icon_sprite();
         <div class="container">
             <nav class="nav" role="navigation" aria-label="Main navigation">
                 <a href="index.php" class="logo" aria-label="CohostIQ - Home">
-                    <div class="logo-icon" aria-hidden="true">C</div>
-                    CohostIQ
+                    <span style="display:block;position:relative;overflow:hidden;width:min(184px, 54vw);max-width:100%;aspect-ratio:5"><img src="/images/cohostiq-wordmark.png" alt="CohostIQ" style="position:absolute;left:-11.11%;top:-50%;width:120%;max-width:none;max-height:none;height:auto;display:block"></span>
                 </a>
                 <div class="nav-links">
 
 
+                    <a href="accounting.php"<?= $currentPage === 'accounting' ? ' aria-current="page"' : '' ?>>Accounting</a>
+                    <a href="owners.php"<?= $currentPage === 'owners' ? ' aria-current="page"' : '' ?>>Owner portal</a>
                     <a href="features.php"<?php echo $currentPage === 'features' ? ' class="active" aria-current="page"' : ''; ?>>Features</a>
                     <a href="integrations.php"<?php echo $currentPage === 'integrations' ? ' class="active" aria-current="page"' : ''; ?>>Integrations</a>
-                    <a href="<?php echo $currentPage === 'hoa' ? 'hoa.php#hoa-pricing' : 'signup.php#pricing'; ?>"<?php echo $currentPage === 'signup' ? ' class="active" aria-current="page"' : ''; ?>>Pricing</a>
+                    <a href="signup.php#pricing"<?php echo $currentPage === 'signup' ? ' class="active" aria-current="page"' : ''; ?>>Pricing</a>
                     <a href="faq.php"<?php echo $currentPage === 'faq' ? ' class="active" aria-current="page"' : ''; ?>>FAQ</a>
                 </div>
                 <div class="nav-actions">
@@ -144,13 +146,17 @@ echo ciq_icon_sprite();
         <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile navigation">
             <a href="index.php">Home</a>
             <a href="index.php#about">About</a>
-            <a href="features.php">Features</a>
+            <a href="accounting.php"<?= $currentPage === 'accounting' ? ' aria-current="page"' : '' ?>>Accounting</a>
+                    <a href="owners.php"<?= $currentPage === 'owners' ? ' aria-current="page"' : '' ?>>Owner portal</a>
+                    <a href="features.php">Features</a>
             <a href="integrations.php">Integrations</a>
-            <a href="<?php echo $currentPage === 'hoa' ? 'hoa.php#hoa-pricing' : 'signup.php#pricing'; ?>">Pricing</a>
+            <a href="signup.php#pricing">Pricing</a>
             <a href="faq.php">FAQ</a>
+            <div class="mobile-nav-actions">
             <a href="https://cohostiq.app/login.php" class="btn btn-outline">Log In</a>
             <a href="https://cohostiq.app/signup/request_demo.php" class="btn btn-secondary">Request a Demo</a>
             <a href="https://cohostiq.app/signup/signup.php" class="btn btn-primary">Start Free Trial</a>
+            </div>
         </div>
     </header>
 
