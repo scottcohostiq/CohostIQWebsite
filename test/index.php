@@ -13,12 +13,18 @@ require_once __DIR__ . '/includes/header.php';
 <a class="tour" href="https://cohostiq.app/signup/demo.php">Try the guided demo →</a>
 <p class="fine">First 2 calendar months free. No card required. US properties and bank accounts only.</p></div>
 <article class="ledger"><p class="kicker">Sample reservation &nbsp; / &nbsp; Lakehouse 04</p>
-<h2>Why the owner gets $70 back</h2>
-<p>The guest paid $1,000 in rent and $350 in fees. Your agreement pays you 20% of rent.</p>
-<dl><dt>Airbnb sends you <small>Cohost payout · 20% of $1,350</small></dt><dd>$270</dd>
-<dt>Your agreed commission <small>20% of $1,000</small></dt><dd>$200</dd>
-<dt>Owner credit</dt><dd>$70</dd></dl>
-<p>CohostIQ calculates the difference for each reservation and automatically credits the owner’s statement.</p>
+<h2>One stay. $100 back to the owner.</h2>
+<p>The guest paid $1,000 in rent, $350 in other fees and $230 for cleaning. Your agreement covers 20% of rent plus $200 for cleaning.</p>
+<dl>
+<dt>Airbnb sends you <small>Cohost payout · 20% of $1,350</small></dt><dd>$270</dd>
+<dt>Your agreed commission <small>20% of $1,000 rent</small></dt><dd>$200</dd>
+<dt><strong>Owner credit on commission</strong></dt><dd>$70</dd>
+<dt>Cleaning payout <small>Airbnb sends you the full guest cleaning fee</small></dt><dd>$230</dd>
+<dt>Your agreed cleaning fee</dt><dd>$200</dd>
+<dt><strong>Owner credit on cleaning</strong></dt><dd>$30</dd>
+<dt>Total owner credit</dt><dd>$100</dd>
+</dl>
+<p>Airbnb sent you $500. Your agreement covers $400. CohostIQ automatically credits the $100 difference to the owner’s statement.</p>
 <a href="accounting.php">See how owner billing works →</a></article></div></section>
 <section class="container workday">
 <p class="kicker">Turnover automation</p>
