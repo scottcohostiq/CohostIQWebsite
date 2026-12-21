@@ -28,15 +28,15 @@ require_once __DIR__ . '/includes/header.php';
 <a href="accounting.php">See how owner billing works →</a></article></div></section>
 <section class="container workday">
 <p class="kicker">Turnover automation</p>
-<h2>Close the repair ticket. CohostIQ creates the $85 owner charge.</h2>
-<p>Here’s what CohostIQ does when a cleaner finds a leaking faucet between stays.</p>
+<h2>From a leaking faucet to an $85 invoice line.</h2>
+<p>The manager never has to open the ticket, create the owner charge or type the line into the invoice. CohostIQ handles all three.</p>
 <ol>
-<li><a href="features.php#operations">The booking schedules the clean</a>
-<p>Once you set up the property’s cleaning template and turn on scheduling, CohostIQ creates the job from the reservation. With automatic updates on, the job follows changes to checkout.</p></li>
-<li><a href="features.php#operations">The cleaner’s report opens a ticket</a>
-<p>The cleaner reports the leak in the app with a photo. CohostIQ opens a maintenance ticket for that property. Your team assigns the repair.</p></li>
-<li><a href="accounting.php">The ticket creates the charge</a>
-<p>The technician logs $65 in labor and $20 in parts. When you close a billable ticket assigned to a billable worker, CohostIQ adds the $85 owner charge and links it to the repair.</p></li>
+<li><a href="features.php#operations">The report opens a ticket</a>
+<p>During a turnover, the cleaner reports a leaking faucet with a photo in the app. CohostIQ opens a maintenance ticket for that property.</p></li>
+<li><a href="accounting.php">Closing the ticket creates the charge</a>
+<p>The technician logs $65 in labor and $20 in parts. When the ticket closes, CohostIQ creates the $85 owner charge automatically if both the ticket and the assigned worker are billable.</p></li>
+<li><a href="accounting.php">The charge goes on the invoice</a>
+<p>When you generate the owner’s next invoice, CohostIQ adds the $85 repair as a line item. You review the draft before sending or posting it.</p></li>
 </ol>
 <a href="owners.php">See what the owner can review →</a>
 </section>
