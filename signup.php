@@ -301,6 +301,7 @@ require_once __DIR__ . '/includes/header.php';
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>All Airbnb payout methods</span></div>
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>Owner statements & billing</span></div>
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>Maintenance ticketing</span></div>
+                    <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>Cleaning operations</span></div>
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>Property item tracking</span></div>
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>Team management</span></div>
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>Reporting & analytics</span></div>

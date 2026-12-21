@@ -1,6 +1,6 @@
 <?php
 $pageTitle = 'Features - CohostIQ';
-$pageDescription = 'CohostIQ features for cohosts and property managers: a core of accounting, PMS sync, maintenance, and reporting, plus optional modules for cleaning, AI guest messaging, a unified inbox, upsells, and a branded guest portal.';
+$pageDescription = 'CohostIQ features for cohosts and property managers: a core of accounting, PMS sync, maintenance, cleaning, and reporting, plus optional modules for AI guest messaging, a unified inbox, upsells, and a branded guest portal.';
 $currentPage = 'features';
 $pageCanonical = '/features.php';
 require_once __DIR__ . '/includes/header.php';
@@ -27,7 +27,7 @@ function ciq_badge_addon() {
             </nav>
             <h1 class="page-header-title">The tools behind every property.</h1>
             <p class="page-header-description">
-                Every CohostIQ account runs on the same core: accounting, PMS sync, maintenance, and reporting. From there, switch on the modules you need, cleaning operations, AI guest messaging, a unified inbox, upsells, and a branded guest portal.
+                Every CohostIQ account runs on the same core: accounting, PMS sync, maintenance, cleaning, and reporting. Optional modules include AI guest messaging, a unified inbox, upsells, and a branded guest portal.
             </p>
         </div>
     </section>
@@ -39,7 +39,7 @@ function ciq_badge_addon() {
                 <span class="section-label">How CohostIQ Is Built</span>
                 <h2 class="section-title">Start with the core. Add what you need.</h2>
                 <p class="section-description">
-                    Every account includes accounting, reservation sync, maintenance, and reporting. Optional modules connect cleaning, owner access, and guest services to those same records.
+                    Every account includes accounting, reservation sync, maintenance, cleaning, and reporting. Optional modules connect owner access and guest services to those same records.
                 </p>
             </div>
 
@@ -74,11 +74,6 @@ function ciq_badge_addon() {
                         Year-over-year revenue, occupancy, expenses, ADR, and cleaning P&amp;L, with date filters and CSV or PDF export.
                     </p>
                 </div>
-            </div>
-
-            <!-- Add-on Modules -->
-            <div style="margin-bottom: 12px; font-weight: 700; color: #233e50; text-transform: uppercase; letter-spacing: 0.6px; font-size: 13px;">Add-on Modules, switch on what you need</div>
-            <div class="features-grid">
                 <div class="feature-card">
                     <div class="feature-icon"><?php echo ciq_icon('spray'); ?></div>
                     <h3 class="feature-title">Cleaning Operations</h3>
@@ -86,6 +81,11 @@ function ciq_badge_addon() {
                         In-house cleaner scheduling, conditional checklists, crews, a mobile app, payroll, supply-level reporting, and linens.
                     </p>
                 </div>
+            </div>
+
+            <!-- Add-on Modules -->
+            <div style="margin-bottom: 12px; font-weight: 700; color: #233e50; text-transform: uppercase; letter-spacing: 0.6px; font-size: 13px;">Add-on Modules, switch on what you need</div>
+            <div class="features-grid">
                 <div class="feature-card">
                     <div class="feature-icon"><?php echo ciq_icon('bot'); ?></div>
                     <h3 class="feature-title">AI Guest Messaging <?php echo ciq_badge_beta(); ?></h3>
@@ -575,25 +575,12 @@ function ciq_badge_addon() {
         </div>
     </section>
 
-    <!-- ===================== ADD-ON MODULES ===================== -->
-    <section class="section section-gray">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label" style="color:#233e50;">Add-On Modules</span>
-                <h2 class="section-title">Switch On What Your Operation Needs</h2>
-                <p class="section-description">
-                    Optional modules that extend the core. Turn on cleaning operations, AI guest messaging, a unified inbox, upsells, and a branded guest portal, each priced separately, each feeding right back into your core accounting and reporting.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Add-on: Cleaning Operations -->
+    <!-- Core: Cleaning Operations -->
     <section class="feature-detail">
         <div class="container">
             <div class="feature-detail-content">
                 <div class="feature-detail-text">
-                    <h3><?php echo ciq_icon('spray'); ?> Full Cleaning Operations <?php echo ciq_badge_addon(); ?></h3>
+                    <h3><?php echo ciq_icon('spray'); ?> Full Cleaning Operations <?php echo ciq_badge_core(); ?></h3>
                     <p>
                         Run your in-house cleaners end to end, or bring in your Turno templates and projects. Either way, cleaning is a first-class part of CohostIQ, and every dollar spent on cleaning lands on the right owner's statement automatically.
                     </p>
@@ -643,12 +630,12 @@ function ciq_badge_addon() {
         </div>
     </section>
 
-    <!-- Add-on: Cleaning Mobile App -->
+    <!-- Core: Cleaning Mobile App -->
     <section class="feature-detail">
         <div class="container">
             <div class="feature-detail-content">
                 <div class="feature-detail-text">
-                    <h3><?php echo ciq_icon('smartphone'); ?> Mobile App for Cleaners <?php echo ciq_badge_addon(); ?></h3>
+                    <h3><?php echo ciq_icon('smartphone'); ?> Mobile App for Cleaners <?php echo ciq_badge_core(); ?></h3>
                     <p>
                         A dedicated mobile app for the people doing the work. Cleaners see their jobs, run the checklist, upload photos, report problems, and track linens. You get a full audit trail behind every turnover.
                     </p>
@@ -685,12 +672,12 @@ function ciq_badge_addon() {
         </div>
     </section>
 
-    <!-- Add-on: Cleaner Payroll -->
+    <!-- Core: Cleaner Payroll -->
     <section class="feature-detail">
         <div class="container">
             <div class="feature-detail-content">
                 <div class="feature-detail-text">
-                    <h3><?php echo ciq_icon('banknote'); ?> Cleaner Pay &amp; Payroll <?php echo ciq_badge_addon(); ?></h3>
+                    <h3><?php echo ciq_icon('banknote'); ?> Cleaner Pay &amp; Payroll <?php echo ciq_badge_core(); ?></h3>
                     <p>
                         Cleaner pay is calculated per job, totaled per pay period, and paid out the way your cleaners actually want to be paid. Cash, check, Venmo, Zelle, PayPal, Stripe, and QuickBooks payroll (coming soon), with quick-pay deep links to skip the typing.
                     </p>
@@ -745,12 +732,12 @@ function ciq_badge_addon() {
         </div>
     </section>
 
-    <!-- Add-on: Supply Levels and Linens -->
+    <!-- Core: Supply Levels and Linens -->
     <section class="feature-detail">
         <div class="container">
             <div class="feature-detail-content">
                 <div class="feature-detail-text">
-                    <h3><?php echo ciq_icon('package'); ?> Supply Levels and Linens <?php echo ciq_badge_addon(); ?></h3>
+                    <h3><?php echo ciq_icon('package'); ?> Supply Levels and Linens <?php echo ciq_badge_core(); ?></h3>
                     <p>
                         Stop running out of paper towels. Stop losing sheets. Your cleaners report supply levels at the end of every job, so you know which homes need a restock before you hear about it from a guest.
                     </p>
@@ -799,6 +786,19 @@ function ciq_badge_addon() {
                         </div>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ADD-ON MODULES ===================== -->
+    <section class="section section-gray">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" style="color:#233e50;">Add-On Modules</span>
+                <h2 class="section-title">Switch On What Your Operation Needs</h2>
+                <p class="section-description">
+                    Optional modules that extend the core. Turn on AI guest messaging, a unified inbox, upsells, and a branded guest portal, each priced separately, each feeding right back into your core accounting and reporting.
+                </p>
             </div>
         </div>
     </section>

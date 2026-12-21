@@ -88,7 +88,7 @@ require_once __DIR__ . '/includes/header.php';
                     <div class="pricing-calc-breakdown-rows" id="calcBreakdownRows"></div>
                 </div>
 
-                <p class="pricing-calc-foot">The first 2 calendar months are free. Estimates cover core features only. Cleaning operations and owner access are priced separately.</p>
+                <p class="pricing-calc-foot">The first 2 calendar months are free. Estimates cover core features only. Cleaning is included. Owner access is priced separately.</p>
             </div>
             <script>
             (function() {
@@ -182,6 +182,7 @@ require_once __DIR__ . '/includes/header.php';
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>All Airbnb payout methods</span></div>
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>Owner statements & billing</span></div>
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>Maintenance ticketing</span></div>
+                    <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>Cleaning operations</span></div>
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>Property item tracking</span></div>
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>Team management</span></div>
                     <div class="included-item"><span class="check"><?php echo ciq_icon('check'); ?></span><span>Reporting & analytics</span></div>

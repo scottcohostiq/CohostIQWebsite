@@ -329,12 +329,12 @@ Short-term rental cohosts and property managers who handle owner billing, payout
 
                 <div class="faq-item" data-category="features">
                     <div class="faq-question">
-                        <h4>What does the cleaning module do?</h4>
+                        <h4>Is cleaning included in the core price?</h4>
                         <div class="faq-toggle">+</div>
                     </div>
                     <div class="faq-answer">
                         <div class="faq-answer-content">
-                            CohostIQ runs cleaning operations end to end. Jobs are auto-created from reservations and assigned to your preferred cleaner or crew per property. Templates support reusable checklists with conditional tasks (different items based on day of week, guest count, pet count, or season), and 4 different pay models per template (total job, lead + sub, per hour, or per room).
+                            Yes. Cleaning operations are included at no extra subscription cost. Jobs are auto-created from reservations and assigned to your preferred cleaner or crew per property. Templates support reusable checklists with conditional tasks (different items based on day of week, guest count, pet count, or season), and 4 different pay models per template (total job, lead + sub, per hour, or per room).
                             <br><br>
                             Cleaners work the job from the mobile cleaning app: timer, step-by-step checklist, photo uploads tied to tasks, problem reporting, and linen tracking when laundry goes off-site. Cleaner pay is calculated per job, totaled per pay period, and paid via cash, check, Venmo, Zelle, PayPal, Stripe, or QuickBooks payroll (coming soon). The cleaning cost flows straight to the right owner's statement.
                             <br><br>
